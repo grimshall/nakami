@@ -59,9 +59,11 @@ export async function POST(req) {
 
       })),
 
-      success_url: `http://localhost:3000/success?session_id={CHECKOUT_SESSION_ID}`,
+      success_url:
+      `https://nakami-tawny.vercel.app/success?session_id={CHECKOUT_SESSION_ID}`,
 
-      cancel_url: `http://localhost:3000/checkout`,
+      cancel_url:
+      `https://nakami-tawny.vercel.app/checkout`,
 
     });
 
