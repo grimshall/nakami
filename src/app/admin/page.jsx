@@ -82,6 +82,13 @@ export default function AdminPage() {
 
 async function savePromotion() {
 
+  if (selectedProducts.length === 0) {
+
+    alert("Please select the product below");
+
+    return;
+  }
+
   try {
       const oldPromotions = await getDocs(
     collection(db, "promotions")

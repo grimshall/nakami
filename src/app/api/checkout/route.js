@@ -59,11 +59,11 @@ export async function POST(req) {
 
       })),
 
-      success_url:
-      `https://nakami-tawny.vercel.app/success?session_id={CHECKOUT_SESSION_ID}`,
+     success_url:
+      `https://nakami-store.vercel.app/success?session_id={CHECKOUT_SESSION_ID}`,
 
       cancel_url:
-      `https://nakami-tawny.vercel.app/checkout`,
+      `https://nakami-store.vercel.app/checkout`,
 
     });
 
